@@ -1,6 +1,6 @@
 ---
-title: AI Automation
-description: Put AI to work on the repetitive stuff and give your team more time back.
+title: AI Consulting & Automation
+description: Could AI and automation save your team time, money, or a few Monday mornings? Let’s find out.
 category: WORK SMARTER
-order: 2
+order: 1
 ---

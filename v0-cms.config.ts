@@ -12,6 +12,7 @@ export default defineConfig({
         role: z.string(),
         intro: fields.textarea(),
         about: fields.textarea(),
+        bio: fields.markdown().meta({ title: 'Full bio' }).optional(),
         email: fields.email().optional(),
         portrait: fields.image().optional(),
         youtube: fields.url().optional(),
@@ -40,7 +41,7 @@ export default defineConfig({
       titleField: 'title',
       schema: z.object({
         title: z.string(),
-        description: fields.textarea(),
+        description: fields.textarea().optional(),
         type: z.string(),
         url: fields.url().optional(),
         order: z.number(),

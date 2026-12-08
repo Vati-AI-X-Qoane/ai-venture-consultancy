@@ -1,6 +1,6 @@
 ---
-title: VC Consultancy
-description: Explore the world of venture with good research, clear thinking, and a fresh perspective.
+title: Venture Capital Consulting
+description: Every pitch has two sides of the table. I fit somewhere between “this could be big” and “how big?”
 category: THINK AHEAD
-order: 3
+order: 2
 ---
