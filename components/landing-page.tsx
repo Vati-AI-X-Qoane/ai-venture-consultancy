@@ -26,7 +26,7 @@ export function LandingPage({ profile, services, insights }: { profile: Profile;
         </div>
       </section>
 
-      <section id="about" className="about shell section-pad"><div className="section-label">A LITTLE ABOUT ME <span>↗</span></div><div className="about-content"><h2>Curiosity, meets<br /><span>real-world impact.</span></h2><div><p>{profile.about}</p><Link href="/bio" className="underlined-link">Let&apos;s get to know each other <ArrowUpRight size={17} /></Link></div></div></section>
+      <section id="about" className="about shell section-pad"><div className="section-label">A LITTLE ABOUT ME <span>↗</span></div><div className="about-content"><h2>Curiosity meets<br /><span>real-world impact.</span></h2><div><p>{profile.about}</p><Link href="/bio" className="underlined-link">Let&apos;s get to know each other <ArrowUpRight size={17} /></Link></div></div></section>
 
       <section id="services" className="services shell section-pad"><div className="section-heading"><div><div className="section-label">HOW I CAN HELP <span>↗</span></div><h2>Good ideas.<br /><span>Better execution.</span></h2></div><p>From figuring out what&apos;s possible to making it happen.</p></div><div className="service-grid">{services.map((service, index) => <article className="service-card" key={service.title}><div className="card-top"><span>0{index + 1} / {service.category}</span><ArrowUpRight size={20} /></div><div><h3>{service.title}</h3><p>{service.description}</p></div><a {...contact} aria-label={`Enquire about ${service.title}`}>Let&apos;s talk <ArrowRight size={16} /></a></article>)}</div></section>
 
